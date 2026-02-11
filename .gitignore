@@ -1,0 +1,4 @@
+.myenv
+predictive_maintenance_model.pkl
+predictive_maintenance.csv
+scaler.pkl
